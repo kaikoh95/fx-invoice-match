@@ -1,0 +1,9 @@
+id,amount,currency,date,description
+INV-001,1000.00,USD,2024-01-15,Website Development
+INV-002,2500.00,EUR,2024-01-20,Marketing Campaign Q1
+INV-003,750.50,GBP,2024-01-22,Cloud Hosting Services
+INV-004,3200.00,USD,2024-01-25,Software License Annual
+INV-005,1800.00,JPY,2024-01-28,Translation Services
+INV-006,950.00,AUD,2024-02-01,Design Consultation
+INV-007,1200.00,CAD,2024-02-05,Legal Services
+INV-008,5000.00,EUR,2024-02-10,Hardware Equipment

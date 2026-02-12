@@ -1,0 +1,27 @@
+{
+  "name": "fx-invoice-match",
+  "version": "1.0.0",
+  "description": "Multi-currency invoice reconciliation CLI tool",
+  "main": "index.js",
+  "bin": {
+    "fx-invoice-match": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node index.js --invoices invoices.csv --payments payments.csv --tolerance 2"
+  },
+  "keywords": [
+    "invoice",
+    "reconciliation",
+    "multi-currency",
+    "fx",
+    "cli",
+    "accounting",
+    "matching"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

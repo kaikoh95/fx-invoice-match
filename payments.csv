@@ -1,0 +1,9 @@
+id,amount,currency,date,reference
+PAY-101,1005.00,USD,2024-01-16,Website Development INV001
+PAY-102,2700.00,EUR,2024-01-21,Marketing Q1
+PAY-103,920.00,USD,2024-01-23,Cloud Hosting
+PAY-104,3200.00,USD,2024-01-26,Software License Annual INV004
+PAY-105,13.50,USD,2024-01-29,Translation Services JP
+PAY-106,650.00,USD,2024-02-02,Design Work
+PAY-107,5100.00,EUR,2024-02-11,Hardware Equipment Purchase
+PAY-108,800.00,GBP,2024-02-15,Unmatched Payment Reference
