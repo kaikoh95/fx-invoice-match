@@ -8,7 +8,8 @@
   },
   "scripts": {
     "start": "node index.js",
-    "demo": "node index.js --invoices invoices.csv --payments payments.csv --tolerance 2"
+    "demo": "node index.js --invoices invoices.csv --payments payments.csv --tolerance 2",
+    "test": "node test/index.test.js"
   },
   "keywords": [
     "invoice",
